@@ -20,34 +20,24 @@ This project was created using [IntelliJ IDEA](https://www.jetbrains.com/idea/),
 
 ## 2. Run the Project:
 
-   2.1.  Before running the project make sure to change the database configuration settings inside the application.properties located in 
-       src/main/java/isd/resources/ with the correct data to match your properties.
+2.1.  Before running the project make sure to change the database configuration settings inside the application.properties located in src/main/java/isd/resources/ with the correct data to match your properties.
 
-       spring.datasource.url=jdbc:postgresql://localhost:5432/<your database name>
-       spring.datasource.username= <your username>
-       spring.datasource.password= <your password>
+spring.datasource.url=jdbc:postgresql://localhost:5432/<your database name>
+spring.datasource.username= <your username>
+spring.datasource.password= <your password>
 
-       For example:
-       spring.datasource.url=jdbc:postgresql://localhost:5432/alprdb
-       spring.datasource.username=postgres
-       spring.datasource.password=admin
+For example:
+spring.datasource.url=jdbc:postgresql://localhost:5432/alprdb
+spring.datasource.username=postgres
+spring.datasource.password=admin
 
-   2.2.  Run the project inside IntelliJ Idea:
+2.2.  Run the project inside IntelliJ Idea:
 
-   -      Start the server-side application:       
-          Open the "alpr-server" project inside IntelliJ Idea, and wait for Maven to download all dependencies.
-          Make sure you set the correct database configuration settings inside the application.properties file, as mentioned above.
-          If this is your first run of the application, change the settings of the spring.jpa.hibernate.ddl-auto inside appication.properties to create- 
-             drop, and change it back to auto after the first run of the application.
-          To start the application, while inside the code repository, you can use maven: mvn spring-boot:run.
-          Open your web browser and type in the address bar: http://localhost:8080/swagger-ui.html so you can see the available REST resources to 
-          test out, then using Postman or something similar send some requests for testing and data manipulation.
+Start the server-side application:       
+Open the "alpr-server" project inside IntelliJ Idea, and wait for Maven to download all dependencies. Make sure you set the correct database configuration settings inside the application.properties file, as mentioned above. If this is your first run of the application, change the settings of the spring.jpa.hibernate.ddl-auto inside appication.properties to create- 
+drop, and change it back to auto after the first run of the application. To start the application, while inside the code repository, you can use maven: mvn spring-boot:run. Open your web browser and type in the address bar: http://localhost:8080/swagger-ui.html so you can see the available REST resources to test out, then using Postman or something similar send some requests for testing and data manipulation.
 
- -        Start the web-side application:
-          Inside the Terminal, use the "ng serve" command to start the web-side front end application.
-          Open your web browser and type in the address bar http://localhost:4200/register to create a user, or go to 
-          http://localhost:4200/login to log in as an administrator using the email admin@gmail.com, and password admin.
-          From there, you can explore and test the different endpoints and features available.
+Start the web-side application: Inside the Terminal, use the "ng serve" command to start the web-side front end application.Open your web browser and type in the address bar http://localhost:4200/register to create a user, or go to http://localhost:4200/login to log in as an administrator using the email admin@gmail.com, and password admin.From there, you can explore and test the different endpoints and features available.
 
 (Optional) If you want to test the Android side application, make sure you have Android Studio installed. Open the alpr-mobile project inside Android Studio. Make sure to connect your Android device to the workstation, and give the appropriate permissions: <a href="https://javatutorial.net/connect-android-device-android-studio">link</a>.
 
