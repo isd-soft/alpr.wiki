@@ -1,6 +1,6 @@
 
-|Issue|Functional Requirements|
-|-----|-----------------------|
+|Issues|Functional Requirements|
+|------|-----------------------|
 |<a href="https://github.com/isd-soft/alpr/issues/10">FR-1</a>| <blockquote class="trello-card"><a href="https://trello.com/c/QXZ61T2A/124-fr-1-implement-registration-for-user">As a person, I want to register as a user, so that I could use the system</a></blockquote><ol><li>The form for registration should ask<ul><li>Email</li><li>First name</li><li>Last name</li><li>Age</li><li>Telephone number</li><li>Company (probably from a drop-down, already provided from admin area)</li><li>Password</li><li>Confirmation of password</li></ul></li><li>After a successful registration the user is redirected to the main page.</li><li>All the registered users belong to the 'User' group.</li></ol>|
 |<a href="https://github.com/isd-soft/alpr/issues/11">FR-2</a>| <blockquote class="trello-card"><a href="https://trello.com/c/1uBuZs6k/125-fr-2-implement-login-for-user">As a person I want to login, so that I could use the system</a></blockquote><ol><li>I can login by providing my email and password.</li></ol>|    
 |<a href="https://github.com/isd-soft/alpr/issues/19">FR-3</a>| <blockquote class="trello-card"><a href="https://trello.com/c/TeKV4ZPs/126-fr-3-implement-car-register-for-user">As a user, I want to register my car(s)</a></blockquote> <ol><li>There should be a form that would allow registering a car/license plate.</li><li>The form should ask for the following information:<ul><li>Car's license plate;</li><li>Car's brand;</li><li>Car's model;</li><li>Car's color;</li><li>Car's photo (optional);</li></ul></li></ol>|
