@@ -12,7 +12,7 @@ ALPR is a platform that would ease the process of validating the number plates o
 
 ### Why Number Plate Validator
 
-Currently this application aims to ease the process of validating the number plates of cars that are entering or exiting a company's property.Also this application is going to solve the following problems:
+Currently this application aims to ease the process of validating the number plates of cars that are entering or exiting a company's property. Also this application is going to solve the following problems:
 <ul>
 <li>it will be posible to check the daily number of cars entered/exited, as well as accepted and rejected</li>
 <li>it will be posible to check the parking spots(total, left, occupied)</li>
