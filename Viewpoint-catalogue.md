@@ -16,3 +16,6 @@ Here you can see some of the viewpoints implemented during Documentation session
 
 2.Class Domain View.
 
+![1](https://user-images.githubusercontent.com/30459983/87437795-6d536f80-c5f7-11ea-89e3-07555ac84160.png)
+
+
