@@ -43,19 +43,19 @@ This project was created using [IntelliJ IDEA](https://www.jetbrains.com/idea/),
           test out, then using Postman or something similar send some requests for testing and data manipulation.
 
  -        Start the web-side application:
-          Inside the Terminal, use ng serve to start the web-side front end application.
+          Inside the Terminal, use the "ng serve" command to start the web-side front end application.
           Open your web browser and type in the address bar http://localhost:4200/register to create a user, or go to 
           http://localhost:4200/login to log in as an administrator using the email admin@gmail.com, and password admin.
           From there, you can explore and test the different endpoints and features available.
 
- -        (Optional) If you want to test the Android side application, make sure you have Android Studio installed.
-          Open the alpr-mobile project inside Android Studio.
-          Make sure to connect your Android device to the workstation, and give the appropriate [Permissions](https://javatutorial.net/connect-android-device-android-studio/).
-          Alternatively, you can emulate a device, using the device manager inside Android Studio. 
-          Once the app is open, you can use the app to take pictures of car plates, scan them, and test the functionalities of the android side mobile 
-          app. 
-          
+(Optional) If you want to test the Android side application, make sure you have Android Studio installed. Open the alpr-mobile project inside Android Studio. Make sure to connect your Android device to the workstation, and give the appropriate permissions: <a href="https://javatutorial.net/connect-android-device-android-studio">link</a>.
 
+
+Alternatively, you can emulate a device, using the device manager inside Android Studio. 
+Once the app is open, you can use the app to take pictures of car plates, scan them, and test the functionalities of the android side mobile 
+app. [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html).
+          
+For a better understanding of the available endpoints, and the available operations, after starting the alpr-server application you can navigate to [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html), and see all the available operations. For the operations available only for the administrator, get the authorization token, and include it into  the authorize header field (don't forget to add Bearer in front, for example: "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkBtIsImV4cCI6MTU5NDczODU3MywiaWF0IjoxNTk0NzMxMzczKnN9SQq-IpefiMKRw2dSKySw1A")
 
 ##    Deployment:
       Go to Intellij
