@@ -6,16 +6,17 @@ This project was created using [IntelliJ IDEA](https://www.jetbrains.com/idea/),
 
 ## General Requirements:
 
-* [Java 8](https://www.oracle.com/java/technologies/jdk8-downloads.html)
-* [Apache Maven](https://maven.apache.org/download.cgi)
-* [PostgreSQL](https://www.postgresql.org/)
-* [NodeJS](https://nodejs.org/en/)
-* [Angular CLI](https://developer.android.com/studio)
+[Java 8](https://www.oracle.com/java/technologies/jdk8-downloads.html)
+[Apache Maven](https://maven.apache.org/download.cgi)
+[PostgreSQL](https://www.postgresql.org/)
+[NodeJS](https://nodejs.org/en/)
+[Angular CLI](https://developer.android.com/studio)
 
 
 ## 1. Prepare the database:
-   1. Install [PostgreSQL](https://www.postgresql.org/).
-   2. Create a database named alprdb using the pgAdmin tool included with PostgreSQL. As an alternative, you can use [DBeaver](https://dbeaver.io/download/), which is a universal database tool for developers.
+
+1. Install [PostgreSQL](https://www.postgresql.org/).
+2. Create a database named alprdb using the pgAdmin tool included with PostgreSQL. As an alternative, you can use [DBeaver](https://dbeaver.io/download/), which is a universal database tool for developers.
 
 ## 2. Run the Project:
 
