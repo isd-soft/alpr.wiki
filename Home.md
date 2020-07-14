@@ -4,7 +4,9 @@
 <li>See the <a href="https://github.com/isd-soft/alpr/wiki/Functional-Requirements">Functional Requirements</a></li>
 <li>See the <a href="https://github.com/isd-soft/alpr/wiki/Non-Functional-Requirements">Non-Functional Requirements</a></li>
 <li>See the <a href="https://github.com/isd-soft/alpr/issues">Project Backlog</a></li>
-<li>See the <a href="https://github.com/isd-soft/alpr/wiki/Getting-Started">Getting Started</a></li></ul>
+<li>See the <a href="https://github.com/isd-soft/alpr/wiki/Getting-Started">Getting Started</a></li>
+<li>See the <a href="https://github.com/isd-soft/alpr/wiki/Viewpoint-catalogue">Viewpoint Catalogue</a></li>
+</ul>
 
 
 ### Introduction
