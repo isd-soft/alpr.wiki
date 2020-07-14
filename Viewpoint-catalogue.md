@@ -1,5 +1,5 @@
 ### Welcome to Viewpoints area!
-# Here you can see some of the viewpoints implemented during Documentation session.
+Here you can see some of the viewpoints implemented during Documentation session.
 
 ### Functional Viewpoint
 1. Back-end functional viewpoint.
