@@ -20,18 +20,15 @@ This project was created using [IntelliJ IDEA](https://www.jetbrains.com/idea/),
 
 ## 2. Run the Project:
 
-2.1.  Before running the project make sure to change the database configuration settings inside the application.properties located in src/main/java/isd/resources/ with the correct data to match your properties.
+1.  Before running the project make sure to change the database configuration settings inside the application.properties located in src/main/java/isd/resources/ with the correct data to match your properties.
 
-spring.datasource.url=jdbc:postgresql://localhost:5432/<your database name>
-spring.datasource.username= <your username>
-spring.datasource.password= <your password>
 
 For example:
 spring.datasource.url=jdbc:postgresql://localhost:5432/alprdb
 spring.datasource.username=postgres
 spring.datasource.password=admin
 
-2.2.  Run the project inside IntelliJ Idea:
+2.  Run the project inside IntelliJ Idea:
 
 Start the server-side application:       
 Open the "alpr-server" project inside IntelliJ Idea, and wait for Maven to download all dependencies. Make sure you set the correct database configuration settings inside the application.properties file, as mentioned above. If this is your first run of the application, change the settings of the spring.jpa.hibernate.ddl-auto inside appication.properties to create- 
@@ -46,7 +43,7 @@ Alternatively, you can emulate a device, using the device manager inside Android
 Once the app is open, you can use the app to take pictures of car plates, scan them, and test the functionalities of the android side mobile 
 app. [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html).
           
-For a better understanding of the available endpoints, and the available operations, after starting the alpr-server application you can navigate to [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html), and see all the available operations. For the operations available only for the administrator, get the authorization token, and include it into  the authorize header field (don't forget to add Bearer in front, for example: "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkBtIsImV4cCI6MTU5NDczODU3MywiaWF0IjoxNTk0NzMxMzczKnN9SQq-IpefiMKRw2dSKySw1A")
+For a better understanding of the available endpoints, and the available operations, after starting the alpr-server application you can navigate to [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html), and see all the available operations. For the operations available only for the administrator, get the authorization token, and include it into  the authorize header field (don't forget to add Bearer in front, for example, _"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkBtIsImV4cCI6MTU5NDczODU3MywiaWF0IjoxNTk0NzMxMzczKnN9SQq-IpefiMKRw2dSKySw1A"_)
 
 ##    Deployment:
       Go to Intellij
