@@ -1,7 +1,7 @@
 ### Contents:
 <ul><li>Introduction</li>
 <li>See the <a href="https://github.com/isd-soft/alpr/wiki/Functional-Requirements">Functional Requirements</a></li>
-<li>See the </li></ul>
+<li>See the <a href="https://github.com/isd-soft/alpr/wiki/Non-Functional-Requirements">Non-Functional Requirements</a></li></ul>
 
 ### Introduction
 
