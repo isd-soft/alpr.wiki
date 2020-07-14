@@ -11,5 +11,8 @@ Here you can see some of the viewpoints implemented during Documentation session
 ![Screen Shot 2020-07-14 at 16 00 18](https://user-images.githubusercontent.com/30459983/87429015-db923500-c5eb-11ea-9e82-b02f6a62819d.png)
 
 ### Informational Viewpoint
-1. Class Domain View.
+1. Class Repository View.
 ![Screen Shot 2020-07-14 at 17 22 43](https://user-images.githubusercontent.com/30459983/87437251-bce56b80-c5f6-11ea-9910-6b7627d8846b.png)
+
+2.Class Domain View.
+
