@@ -43,7 +43,9 @@ Alternatively, you can emulate a device, using the device manager inside Android
 Once the app is open, you can use the app to take pictures of car plates, scan them, and test the functionalities of the android side mobile 
 app. [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html).
           
-For a better understanding of the available endpoints, and the available operations, after starting the alpr-server application you can navigate to [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html), and see all the available operations. For the operations available only for the administrator, get the authorization token, and include it into  the authorize header field (don't forget to add Bearer in front, for example, _"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkBtIsImV4cCI6MTU5NDczODU3MywiaWF0IjoxNTk0NzMxMzczKnN9SQq-IpefiMKRw2dSKySw1A"_)
+For a better understanding of the available endpoints, and the available operations, after starting the alpr-server application you can navigate to [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html), and see all the available operations. 
+If you have a heroku server set up, then navigate to {your-heroku-server-link}/swagger-ui.html
+For the operations available only for the administrator, get the authorization token, and include it into  the authorize header field (don't forget to add Bearer in front, for example, _"Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkBtIsImV4cCI6MTU5NDczODU3MywiaWF0IjoxNTk0NzMxMzczKnN9SQq-IpefiMKRw2dSKySw1A"_)
 
 ##    Deployment:
       Go to Intellij
