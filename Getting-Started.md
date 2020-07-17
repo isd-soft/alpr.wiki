@@ -40,8 +40,7 @@ Start the web-side application: Inside the Terminal, use the "ng serve" command 
 
 
 Alternatively, you can emulate a device, using the device manager inside Android Studio. 
-Once the app is open, you can use the app to take pictures of car plates, scan them, and test the functionalities of the android side mobile 
-app. [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html).
+Once the app is open, you can use the app to take pictures of car plates, scan them, and test the functionalities of the android side mobile.
           
 For a better understanding of the available endpoints, and the available operations, after starting the alpr-server application you can navigate to [http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html), and see all the available operations. 
 If you have a heroku server set up, then navigate to {your-heroku-server-link}/swagger-ui.html
